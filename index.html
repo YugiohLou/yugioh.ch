@@ -3,75 +3,89 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YuGiOh.ch</title>
+<title>YuGiOh.ch - Die verrückte Webseite</title>
 
 <style>
 body{
-    font-family: Arial, sans-serif;
-    background:#111;
-    color:white;
     margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#111,#222,#333);
+    color:white;
+    text-align:center;
 }
 
 header{
-    background:#0066cc;
-    padding:20px;
-    text-align:center;
+    background:#ff6600;
+    padding:25px;
+    box-shadow:0 0 20px black;
 }
 
 h1{
     margin:0;
+    font-size:3em;
 }
 
-.menu{
-    padding:20px;
-    max-width:1000px;
-    margin:auto;
+nav{
+    background:#222;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff6600;
+}
+
+section{
+    padding:40px 20px;
+}
+
+img{
+    max-width:700px;
+    width:90%;
+    border-radius:20px;
+    border:5px solid #ff6600;
+    box-shadow:0 0 20px black;
 }
 
 details{
+    max-width:800px;
+    margin:20px auto;
     background:#222;
-    margin-bottom:15px;
-    border-radius:10px;
-    padding:10px;
+    border-radius:15px;
+    padding:15px;
+    font-size:20px;
+    text-align:left;
 }
 
 summary{
     cursor:pointer;
-    font-size:22px;
+    font-weight:bold;
+    color:#ff9900;
+}
+
+.big-button{
+    display:inline-block;
+    background:red;
+    color:white;
+    text-decoration:none;
+    padding:20px 40px;
+    font-size:28px;
+    border-radius:15px;
+    margin:20px;
     font-weight:bold;
 }
 
-.content{
-    padding-top:15px;
+.big-button:hover{
+    background:darkred;
 }
 
-footer{
-    text-align:center;
-    padding:20px;
-    background:#000;
-    margin-top:30px;
-}
-</style>
-</head>
-
-<body>
-
-<header>
-    <h1>YuGiOh.ch</h1>
-    <p>Willkommen auf meiner Webseite</p>
-</header>
-
-<div class="menu">
-
-    <details>
-        <summary>🏠 Home</summary>
-        <div class="content">
-            Website by LouLover
-        </div>
-    </details>
-
-    <details>
-        <summary>🃏 Karten</summary>
-        <div class="content">
-        
+.giant-link{
+    display:block;
+    margin-top:
